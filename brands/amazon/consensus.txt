@@ -61,7 +61,6 @@ com.android.printspooler                                # 3/9 printing: nothing 
 com.amazon.device.sale.service                          # 2/9 sale / deal campaign service
 com.amazon.device.telemetry.emitter                     # 2/9 new in Fire OS 8, no components of its own
 com.amazon.firetv.androidskillconnectioncapability      # 2/9 Alexa skill connections / Alexa+ events, new in Fire OS 8
-com.amazon.ftvspatial                                   # 2/9 presence and indoor-location sensing (SensorDataReceiver, IlsProximityReceiver)
 com.amazon.imdb.tv.android.app                          # 2/9 Freevee stub
 com.amazon.rtcsessioncontroller                         # 2/9 Alexa calling / Drop In sessions
 com.amazon.smarthomemapviewapp                          # 2/9 smart home dashboard (cameras, lights)
